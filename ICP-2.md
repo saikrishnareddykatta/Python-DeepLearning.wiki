@@ -20,6 +20,15 @@ The objective of this ICP is to learn about loop structures, list, tuples, set, 
 * List comprehensions
 N: No of students (Read input from user)
 
+`print("Using Loops:")`
+`for n in my_list:`
+    `weight_list.append(n * 0.453592)`
+
+`print("Using List Comprehensions:")`
+`weight_list2 = [n * 0.453592 for n in my_list]`
+
+**A comprehensive loop is more efficient since it uses all the declaration,variable and iteration in the loop.**
+
 **Output can be visualized as follows**
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/ICP%202/Documentation/weights.PNG)
 
