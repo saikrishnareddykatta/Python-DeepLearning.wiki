@@ -2,7 +2,7 @@
 
 ## Objective
 
-The objective of this ICP is to learn about object oriented, numpy package in python programming language. Performed some of the tasks which helped to learn the basics of python to use Inheritance between two classes, how to get extract particular data from websites/ URL's using Web Scraping and multiple operations on arrays using numpy package.
+The objective of this ICP is to learn about object oriented, numpy package in python programming language. Performed some of the tasks which helped to learn the basics of python to use Inheritance between two classes, how to get extract particular data from websites/ URL's using web scraping and performing multiple operations on arrays using numpy package.
 
 ## In this ICP we have discussed about
 * Classes
@@ -11,7 +11,7 @@ The objective of this ICP is to learn about object oriented, numpy package in py
 * Multiple Inheritance
 * Numpy Package
 * Web Scraping
-* Use Case Description about Inheritance, Numpy Package, Web Scraping
+* Use Case Descriptions about Inheritance, Numpy Package, Web Scraping
 
 ## Tasks performed in this ICP
 **1. Create a class Employee and then do the following**
