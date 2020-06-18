@@ -20,6 +20,8 @@ In this ICP we have discussed about Classification Algorithms of Supervised Lear
 ### Visualisation:
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/ICP%204/Documents/knn_and_correaltion_visualisation.png)
 
+**Yes, we should keep this feature due to the strong correlation with between the two columns.**
+
 **2. Use dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd**
 * Implement Naïve Bayes method using scikit-learn library
 * Use train_test_split to create training and testing part
