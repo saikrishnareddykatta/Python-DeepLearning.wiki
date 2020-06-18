@@ -43,4 +43,4 @@ In this ICP we have discussed about Classification Algorithms of Supervised Lear
 
 ### For the given data set https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd Naive Bayes algorithm has an accuracy of 46.15 where as SVM Method has an accuracy of 40.0, So Naive Bayes algorithm has better accuracy when compared to SVM method for the given data set.
 
-[Link for the video](https://www.youtube.com/watch?v=Wl4kYLDhTZU&t=4s)
+[Link for the Youtube video](https://www.youtube.com/watch?v=Wl4kYLDhTZU&t=4s)
