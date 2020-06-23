@@ -32,4 +32,6 @@ https://umkc.box.com/s/ohp4ys6b1gv1qa8wxh7infnzw13vjeso
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/ICP%205/Documents/wine_quality_code.PNG)
 ### Output:
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/ICP%205/Documents/wine_quality_output.PNG)
+
+
 [Link for YouTube video](https://www.youtube.com/watch?v=eqjOy2Rke1g&t=1s)
