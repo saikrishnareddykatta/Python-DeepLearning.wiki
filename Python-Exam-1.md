@@ -15,26 +15,28 @@ We have used both supervised and unsupervised learning approaches to get the sol
 We have divided the task in such a way that one person one question and then we clubbed all ours tasks together into one single source file, a video explaining each code, a detailed report of execution.
 
 ### Task 1:
-Given with the credit data which contains time taken for the transaction, V1-V28 confidential info, Transaction amount and Nature of transaction (Fraud or Non-Fraud)
+
+**Given with the credit data which contains time taken for the transaction, V1-V28 confidential info, Transaction amount and Nature of transaction (Fraud or Non-Fraud)**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%201%20documents/task_1_code_1.PNG)
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%201%20documents/task_1_code_2.PNG)
 
-a. Naïve Bayes was used as the initial classification technique and resulted in a 99.30% accuracy rate.
+**a. Naïve Bayes was used as the initial classification technique and resulted in a 99.30% accuracy rate.**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%201%20documents/Output(NB).png)
 
-b. There are 284,315 causes of real transactions and 492 cases of fraudulent transactions in our dataset, this can be visually represented as a percentage using a pie chart: 
+**b. There are 284,315 causes of real transactions and 492 cases of fraudulent transactions in our dataset, this can be visually represented as a percentage using a pie chart**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%201%20documents/Output%20(Graph).png)
 
-c. KNN is a useful technique to use for this problem since the unbalanced dataset gets split into a binary choice of real (0) and fraud (1) and thus there is not a bias towards one of the options. The test sample is then used to get a more accurate result without losing any information. Using KNN we were able to get an accuracy rate of 99.85%.
+**c. KNN is a useful technique to use for this problem since the unbalanced dataset gets split into a binary choice of real (0) and fraud (1) and thus there is not a bias towards one of the options. The test sample is then used to get a more accurate result without losing any information. Using KNN we were able to get an accuracy rate of 99.85%.**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%201%20documents/Output(kNN).png)
 
 ### Task 2
-The Dataset given provided has five columns CustomerID, Gender, Age, Annual Income and Spending score. Of which we need to club these people based on their Annual Income and Spending.
+
+**The Dataset given provided has five columns CustomerID, Gender, Age, Annual Income and Spending score. Of which we need to club these people based on their Annual Income and Spending.**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%202%20documents/task2_code_1.PNG)
 
@@ -42,17 +44,18 @@ The Dataset given provided has five columns CustomerID, Gender, Age, Annual Inco
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%202%20documents/task2_code_3.PNG)
 
-a. Report which K is the best using the elbow method. 
+
+**a. Report which K is the best using the elbow method.**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%202%20documents/elbow%20plot.png)
 
 From the graph we can see after 5 clusters the graph is reduced at constant pace so we can take number of clusters as 5.
 
-b. Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches (before applying clustering clean the data setif needed)
+**b. Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches (before applying clustering clean the data setif needed)**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%202%20documents/output.jpg)
 
-c. Can you interpret the clustering result that you have visualized?
+**c. Can you interpret the clustering result that you have visualized?**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%202%20documents/image1.png)
 
@@ -62,7 +65,7 @@ From the first graph we can clearly state that there can be only 5 clusters.
 
 ### Task 3
 
-Predicting the temperature using the weather details specified in the data set weather.csv containing 12 columns. 
+**Predicting the temperature using the weather details specified in the data set weather.csv containing 12 columns**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%203%20documents/task3_code_1.PNG)
 
@@ -70,19 +73,19 @@ Predicting the temperature using the weather details specified in the data set w
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%203%20documents/task3_code_3.PNG)
 
-a. Apply some Exploratory Data Analysis to draw some insight from the data.
+**a. Apply some Exploratory Data Analysis to draw some insight from the data.**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%203%20documents/task3_output_1.png)
 
 All the features and target label has been visualized with values on X axis and no of the records in the data set on Y Axis.
 
-b. Visualize the data and draw the model line
+**b. Visualize the data and draw the model line**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%203%20documents/task3_output_2.png)
 
 The top 3 correlated features in the data set with respect to the target label are Apparent Temperature, Wind Speed, and Wind Barring. The data of these 3 features is visualized with target label “temperature”.
 
-c. Evaluate the model and try to interpret the performance that you get.
+**c. Evaluate the model and try to interpret the performance that you get.**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%203%20documents/task3_output_3.PNG)
 
@@ -92,7 +95,7 @@ Two Models have trained for the following data set. First model with all the fea
 
 ### Task 4
 
-In this task, it is been stated to apply the classification algorithm to the data set “spam.csv” and transform the text data into numerical data using TFIDF, COUNT VECTORIZER. 
+**In this task, it is been stated to apply the classification algorithm to the data set “spam.csv” and transform the text data into numerical data using TFIDF, COUNT VECTORIZER**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%204%20documents/task4_code_1.PNG)
 
@@ -114,7 +117,7 @@ Whereas for Count Vectorizer technique, the accuracy score improved to 98.74%
 
 ### Task 5
 
-Pick any dataset online for the classification problem which includes both numeric and non-numeric features. So here we have decided to use cars.csv data set which 8 columns and 261 rows. 
+**Pick any dataset online for the classification problem which includes both numeric and non-numeric features. So here we have decided to use cars.csv data set which 8 columns and 261 rows.** 
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%205%20documents/task5_code_1.PNG)
 
@@ -128,7 +131,7 @@ Pick any dataset online for the classification problem which includes both numer
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%205%20documents/task5_code_6.PNG)
 
-a. Perform exploratory data analysis on the data set (it can be anything on your choice that gives insight about the dataset).
+**a. Perform exploratory data analysis on the data set (it can be anything on your choice that gives insight about the dataset).**
 
 Top three correlated features are also printed. Scatter plot is used to plot the data for each column or feature against the target column “brand”.
 
@@ -146,7 +149,7 @@ Top three correlated features are also printed. Scatter plot is used to plot the
 
 Performed visualizations on features vs target label (brand) in the data set.  
 
-b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better result.
+**b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better result.**
 
 To apply the KNN classification we have to find the K value i.e. the number of clusters.
 
@@ -168,7 +171,7 @@ Support Vector Machines Accuracy Score:  0.7019230769230769
 
 Among three classifiers, KNN gives the better result, which has got highest accuracy value.
 
-c. Try SVM with linear and non-linear kernel and report which one gives better performance.
+**c. Try SVM with linear and non-linear kernel and report which one gives better performance.**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Python%20Exam%201/Documentation/task%205%20documents/task5_output_11.PNG)
 
