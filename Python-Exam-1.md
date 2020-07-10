@@ -5,6 +5,16 @@
 ## Introduction:
 During the Python and Deep learning lecture we learnt the basics of python (loops, functions), Classes and Web scraping, Machine learning and its techniques. This report illustrates how each task is performed such as way of approach, techniques applied, coding and executing the output. Every task detail is elaborated in the below sections.
 
+## Team members:
+
+1. Rajashekar Reddy Vemula (Class ID:47)
+
+2. Shravyala Keesari (Class ID:22)
+	
+3. Sai Krishna Reddy Katta (Class ID:21)
+	
+4. Ashish Sharma (Class ID:44)	
+
 ## Objectives: 
 The main objective of this assignment is to implement all the skills and knowledge which we have learnt during the 7 lectures of python course. The first question is to apply different classification techniques learnt. Second question comprises of finding the number of clusters that can be done using elbow method and to find silhouette score. The third question consists of creating a temperature prediction model and data visualization and evaluation. The fourth question works on conversion of text classification techniques like tfidf, count vectorizer etc. The fifth question comprises of finding the best algorithm for the dataset containing both numeric and non-numeric data types. This involves performing data analysis and applying classification algorithms.
 
