@@ -113,3 +113,5 @@ In this ICP, we have discussed about Neural Network, Backpropagation, Activation
 **Predicted Digit is 6.**
 
 **Observation: If the Scaling of Images is not done then Loss will be increased and Accuracy of the model will be decreased.**
+
+[Link for YouTube video](https://youtu.be/5jtYJBVSoxI)
