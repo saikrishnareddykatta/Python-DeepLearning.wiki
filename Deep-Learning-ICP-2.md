@@ -20,31 +20,31 @@ In this ICP, we have discussed about Neural Network, Backpropagation, Activation
 
 ### Code:
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%201%262/task1-2_code_1.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%201%262/task1-2_code_1.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%201%262/task1-2_code_2.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%201%262/task1-2_code_2.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%201%262/task1-2_code_3.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%201%262/task1-2_code_3.PNG)
 
 ### Output:
 
 **First Image in the training data set.**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%201%262/task1-2_output_1.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%201%262/task1-2_output_1.png)
 
 **Digit from the test data set**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%201%262/task1-2_output_2.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%201%262/task1-2_output_2.png)
 
 **Accuracy of train data and test data**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%201%262/task1-2_output_3.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%201%262/task1-2_output_3.png)
 
 **Loss of train data and test data**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%201%262/task1-2_output_4.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%201%262/task1-2_output_4.png)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%201%262/task1-2_output_5.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%201%262/task1-2_output_5.PNG)
 
 **Evaluation Result on Test Data: Loss - 0.11, Accuracy - 0.96**
 
@@ -54,27 +54,27 @@ In this ICP, we have discussed about Neural Network, Backpropagation, Activation
 
 ### Code:
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%203/task3_code_1.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%203/task3_code_1.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%203/task3_code_2.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%203/task3_code_2.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%203/task3_code_3.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%203/task3_code_3.PNG)
 
 ### Output:
 
 **First Image in the training data set.**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%203/task3_output_1.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%203/task3_output_1.png)
 
 **Accuracy of train data and test data**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%203/task3_output_2.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%203/task3_output_2.png)
 
 **Loss of train data and test data**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%203/task3_output_3.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%203/task3_output_3.png)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%203/task3_output_4.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%203/task3_output_4.PNG)
 
 **Evaluation Result on Test Data: Loss - 0.10, Accuracy - 0.97**
 
@@ -82,31 +82,31 @@ In this ICP, we have discussed about Neural Network, Backpropagation, Activation
 
 ### Code:
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%204/task4_code_1.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%204/task4_code_1.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%204/task4_code_2.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%204/task4_code_2.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%204/task4_code_3.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%204/task4_code_3.PNG)
 
 ### Output:
 
 **First Image in the training data set.**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%204/task4_output_1.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%204/task4_output_1.png)
 
 **Digit from the test data set**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%204/task4_output_2.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%204/task4_output_2.png)
 
 **Accuracy of train data and test data**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%204/task4_output_3.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%204/task4_output_3.png)
 
 **Loss of train data and test data**
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%204/task4_output_4.png)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%204/task4_output_4.png)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%20%202/Documentation/task%204/task4_output_5.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%202/Documentation/task%204/task4_output_5.PNG)
 
 **Evaluation Result on Test Data: Loss - 0.18, Accuracy - 0.94**
 
