@@ -119,3 +119,5 @@ Change in Loss: -0.25%
 **The Loss and Accuracy for both validation data after applying additional parameters**
 
 ![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/Loss%20and%20Accuracy%20for%20Validation%20data%20with%20additional%20parameters.png)
+
+[YouTube Video Link](https://youtu.be/LAVHDJ_Cjq0)
