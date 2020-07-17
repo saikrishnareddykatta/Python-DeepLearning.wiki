@@ -40,41 +40,41 @@ In this ICP, we have discussed about Convolutional Neural Network (CNN), Traditi
 
 ### Code - Without Additional Parameters:
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1_code_1.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1_code_1.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1_code_2.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1_code_2.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1_code_3.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1_code_3.PNG)
 
 ### Output:
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1_output_1.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1_output_1.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1_output_2.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1_output_2.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1_output_3.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1_output_3.PNG)
 
 ### Code - With Additional Parameters:
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1-2_code_1.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1-2_code_1.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1-2_code_2.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1-2_code_2.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1-2_code_3.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1-2_code_3.PNG)
 
 ### Output:
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1-2_output_1.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1-2_output_1.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1-2_output_2.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1-2_output_2.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1-2_output_3.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1-2_output_3.PNG)
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1-2_output_4.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1-2_output_4.PNG)
 
 ### Comparison of Model with and without Parameters
 
-![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201%263/task1-2_code_4.PNG)
+![](https://github.com/saikrishnareddykatta/Python-DeepLearning/blob/master/Deep%20Learning%20ICP%204/Documentation/task%201/task1-2_code_4.PNG)
 
 Accuracy without additional parameters: 0.71%
 
